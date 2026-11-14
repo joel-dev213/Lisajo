@@ -46,6 +46,8 @@ header h1{font-size:28px}
 header select{padding:10px 16px;font-weight:600;border-radius:10px}
 .card{border-radius:16px;padding:22px;box-shadow:0 1px 3px rgba(16,24,40,.06),0 6px 18px rgba(16,24,40,.05)}
 .card h2{font-size:17px;margin-bottom:14px}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.card-head h2{margin:0}
 .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:18px}
 .grid .card:nth-child(1){border-top:4px solid var(--ok)}
 .grid .card:nth-child(2){border-top:4px solid var(--brand)}
@@ -64,3 +66,5 @@ tbody tr:hover{background:var(--bg)}
 input,select{padding:10px 12px;border-radius:10px}
 .pill{padding:3px 11px}
 @media (max-width:900px){.app{grid-template-columns:1fr}.side{position:static;height:auto;padding:14px}.side nav{flex-direction:row;overflow-x:auto}.side nav button{white-space:nowrap}.mini{display:none}.main{padding:16px}.two{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted)}
+.field input,.field select{font-weight:400;color:var(--text);width:100%}
