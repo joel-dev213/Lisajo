@@ -7,8 +7,8 @@
  */
 export const RENT = {
   "1 Bedroom": 15000,
-  "2 Bedroom": 25000,
-  Shop: 40000,
+  "2 Bedroom": 15000,
+  Shop: 7000,
 };
 
 /** Unit types available when adding/editing a tenant. */

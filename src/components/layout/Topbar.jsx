@@ -1,3 +1,4 @@
+import InstallButton from "@/components/layout/InstallButton";
 import { useLedger } from "@/context/LedgerContext";
 import { useNavigation } from "@/context/NavigationContext";
 import { MONTHS, NAV_ITEMS } from "@/lib/constants";
@@ -14,13 +15,16 @@ export default function Topbar() {
         <h1>{current.title}</h1>
         <div className="note">Rent is due on the 10th of every month</div>
       </div>
-      <select value={month} onChange={(event) => setMonth(event.target.value)}>
-        {MONTHS.map((m) => (
-          <option key={m} value={m}>
-            {monthLabel(m)}
-          </option>
-        ))}
-      </select>
+      <div className="top-actions">
+        <InstallButton />
+        <select value={month} onChange={(event) => setMonth(event.target.value)}>
+          {MONTHS.map((m) => (
+            <option key={m} value={m}>
+              {monthLabel(m)}
+            </option>
+          ))}
+        </select>
+      </div>
     </header>
   );
 }

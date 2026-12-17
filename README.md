@@ -14,6 +14,13 @@ npm run dev
 
 MVP front end only (React + Vite). Data is in memory; SMS sending is simulated.
 
+## Download & install
+
+Lisajo ships as an installable PWA: one release works on Ubuntu/laptop (Chrome or
+Edge) and phones (Android Chrome, iOS Safari). Ready-to-serve archives live in
+[`release/`](release/); run `npm run release` to rebuild them. See
+[`release/INSTALL.md`](release/INSTALL.md) for step-by-step install instructions.
+
 ## Project structure
 
 Feature-first layout: shared UI and domain logic live at the top level, while
